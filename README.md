@@ -1,5 +1,10 @@
 # IQ Test — Backend Wiring Proof-of-Concept
 
+## Live demo
+
+https://upwork-demo-101-next-js-full-stack.vercel.app
+
+
 A single, deployable vertical slice of the exact stack an IQ-test app needs:
 **Quiz → Stripe Checkout → Supabase → Claude → Resend**, running on Next.js
 (App Router) + TypeScript + Tailwind.
