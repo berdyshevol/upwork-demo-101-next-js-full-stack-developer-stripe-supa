@@ -1,0 +1,12 @@
+{
+  "total": 11,
+  "passing": 11,
+  "spec_files": [
+    "tests/checkout.spec.ts",
+    "tests/persistence.spec.ts",
+    "tests/email.spec.ts",
+    "tests/result.spec.ts",
+    "tests/webhook.spec.ts",
+    "tests/byok.spec.ts"
+  ]
+}
